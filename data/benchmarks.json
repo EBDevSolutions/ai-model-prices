@@ -265,8 +265,8 @@
         "interval_90_metric": null,
         "source_display_score": 43.6,
         "source_display_interval_90": {
-          "lower": 38.38,
-          "upper": 48.8
+          "lower": 38.37,
+          "upper": 48.81
         },
         "source_url": "https://benchlm.ai/models/gpt-5-4-nano",
         "model_key": "gpt-5-4-nano"
@@ -443,8 +443,8 @@
         "interval_90_metric": null,
         "source_display_score": 42.5,
         "source_display_interval_90": {
-          "lower": 32.54,
-          "upper": 52.4
+          "lower": 32.58,
+          "upper": 52.44
         },
         "source_url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
         "model_key": "gemini-3-1-flash-lite"
@@ -549,8 +549,8 @@
         "interval_90_metric": null,
         "source_display_score": 65.2,
         "source_display_interval_90": {
-          "lower": 60.87,
-          "upper": 69.47
+          "lower": 60.86,
+          "upper": 69.46
         },
         "source_url": "https://benchlm.ai/models/kimi-k3",
         "model_key": "kimi-3"
@@ -1381,7 +1381,7 @@
         "interval_90_metric": null,
         "source_display_score": 57.2,
         "source_display_interval_90": {
-          "lower": 47.18,
+          "lower": 47.2,
           "upper": 67.22
         },
         "source_url": "https://benchlm.ai/models/gpt-5-3-codex",
@@ -1500,8 +1500,8 @@
         "interval_90_metric": null,
         "source_display_score": 45.6,
         "source_display_interval_90": {
-          "lower": 40.69,
-          "upper": 50.49
+          "lower": 40.7,
+          "upper": 50.5
         },
         "source_url": "https://benchlm.ai/models/grok-4-3",
         "model_key": "grok-4-3"
@@ -1549,8 +1549,8 @@
         "interval_90_metric": null,
         "source_display_score": 60.5,
         "source_display_interval_90": {
-          "lower": 56.38,
-          "upper": 64.58
+          "lower": 56.36,
+          "upper": 64.56
         },
         "source_url": "https://benchlm.ai/models/grok-4-5",
         "model_key": "grok-4-5"
@@ -1913,8 +1913,8 @@
         "interval_90_metric": null,
         "source_display_score": 61,
         "source_display_interval_90": {
-          "lower": 56.89,
-          "upper": 65.09
+          "lower": 56.88,
+          "upper": 65.08
         },
         "source_url": "https://benchlm.ai/models/claude-sonnet-5",
         "model_key": "claude-sonnet-5"
@@ -2150,8 +2150,8 @@
         "interval_90_metric": null,
         "source_display_score": 51.6,
         "source_display_interval_90": {
-          "lower": 46.78,
-          "upper": 56.4
+          "lower": 46.77,
+          "upper": 56.39
         },
         "source_url": "https://benchlm.ai/models/kimi-k2-7-code",
         "model_key": "kimi-k2-7-code"
@@ -2416,8 +2416,8 @@
         "interval_90_metric": null,
         "source_display_score": 61,
         "source_display_interval_90": {
-          "lower": 56.95,
-          "upper": 65.11
+          "lower": 56.94,
+          "upper": 65.1
         },
         "source_url": "https://benchlm.ai/models/gpt-5-6-luna",
         "model_key": "gpt-5-6-luna"
@@ -2721,8 +2721,8 @@
         "interval_90_metric": null,
         "source_display_score": 78.6,
         "source_display_interval_90": {
-          "lower": 74.53,
-          "upper": 82.63
+          "lower": 74.54,
+          "upper": 82.64
         },
         "source_url": "https://benchlm.ai/models/claude-fable-5-1",
         "model_key": "claude-fable-5-1"
@@ -2838,8 +2838,8 @@
         "interval_90_metric": null,
         "source_display_score": 61.3,
         "source_display_interval_90": {
-          "lower": 57.19,
-          "upper": 65.47
+          "lower": 57.18,
+          "upper": 65.46
         },
         "source_url": "https://benchlm.ai/models/gpt-6-luna",
         "model_key": "gpt-6-luna"
@@ -3014,8 +3014,8 @@
     "source_url": "https://benchlm.ai/data/models.json",
     "dataset_url": "https://benchlm.ai/data",
     "license": "MIT",
-    "generated_at": "2026-12-12T20:09:57.350Z",
-    "source_last_updated": "December 12, 2026",
+    "generated_at": "2026-12-13T18:03:38.799Z",
+    "source_last_updated": "December 13, 2026",
     "policy": "Exact provider/model matches; model-level verified coverage and no generated rows. Raw cells are reported by the aggregator, not individually verified by this importer. Categories are exploratory, not controlled comparisons. Vendor evidence has priority.",
     "matched_models": 44
   }
