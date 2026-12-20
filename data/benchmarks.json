@@ -151,10 +151,10 @@
         "verified_benchmark_count": 47,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 63.1,
+        "source_display_score": 63,
         "source_display_interval_90": {
-          "lower": 58.92,
-          "upper": 67.32
+          "lower": 58.78,
+          "upper": 67.22
         },
         "source_url": "https://benchlm.ai/models/gpt-5-4",
         "model_key": "gpt-5-4"
@@ -209,8 +209,8 @@
         "interval_90_metric": null,
         "source_display_score": 50,
         "source_display_interval_90": {
-          "lower": 45.4,
-          "upper": 54.54
+          "lower": 45.39,
+          "upper": 54.53
         },
         "source_url": "https://benchlm.ai/models/gpt-5-4-mini",
         "model_key": "gpt-5-4-mini"
@@ -265,8 +265,8 @@
         "interval_90_metric": null,
         "source_display_score": 43.6,
         "source_display_interval_90": {
-          "lower": 38.44,
-          "upper": 48.84
+          "lower": 38.42,
+          "upper": 48.82
         },
         "source_url": "https://benchlm.ai/models/gpt-5-4-nano",
         "model_key": "gpt-5-4-nano"
@@ -441,10 +441,10 @@
         "verified_benchmark_count": 10,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 42.5,
+        "source_display_score": 42.4,
         "source_display_interval_90": {
-          "lower": 32.57,
-          "upper": 52.45
+          "lower": 32.48,
+          "upper": 52.36
         },
         "source_url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
         "model_key": "gemini-3-1-flash-lite"
@@ -500,8 +500,8 @@
         "interval_90_metric": null,
         "source_display_score": 48.1,
         "source_display_interval_90": {
-          "lower": 43.37,
-          "upper": 52.85
+          "lower": 43.35,
+          "upper": 52.81
         },
         "source_url": "https://benchlm.ai/models/gemini-3-5-flash-lite",
         "model_key": "gemini-3-5-flash-lite"
@@ -549,8 +549,8 @@
         "interval_90_metric": null,
         "source_display_score": 65.2,
         "source_display_interval_90": {
-          "lower": 60.89,
-          "upper": 69.51
+          "lower": 60.84,
+          "upper": 69.48
         },
         "source_url": "https://benchlm.ai/models/kimi-k3",
         "model_key": "kimi-3"
@@ -633,8 +633,8 @@
         "interval_90_metric": null,
         "source_display_score": 58.3,
         "source_display_interval_90": {
-          "lower": 54.32,
-          "upper": 62.34
+          "lower": 54.29,
+          "upper": 62.31
         },
         "source_url": "https://benchlm.ai/models/qwen3-7-max",
         "model_key": "qwen3-7-max"
@@ -703,8 +703,8 @@
         "interval_90_metric": null,
         "source_display_score": 74.8,
         "source_display_interval_90": {
-          "lower": 70.75,
-          "upper": 78.93
+          "lower": 70.67,
+          "upper": 78.87
         },
         "source_url": "https://benchlm.ai/models/claude-fable",
         "model_key": "claude-fable-5"
@@ -808,7 +808,7 @@
         "source_display_score": 54.3,
         "source_display_interval_90": {
           "lower": 50.05,
-          "upper": 58.49
+          "upper": 58.51
         },
         "source_url": "https://benchlm.ai/models/claude-opus-4-5",
         "model_key": "claude-opus-4-5"
@@ -917,10 +917,10 @@
         "verified_benchmark_count": 40,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 59.7,
+        "source_display_score": 59.5,
         "source_display_interval_90": {
-          "lower": 55.55,
-          "upper": 63.77
+          "lower": 55.34,
+          "upper": 63.62
         },
         "source_url": "https://benchlm.ai/models/claude-opus-4-6",
         "model_key": "claude-opus-4-6"
@@ -1008,10 +1008,10 @@
         "verified_benchmark_count": 47,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 66.5,
+        "source_display_score": 66.4,
         "source_display_interval_90": {
-          "lower": 62.45,
-          "upper": 70.45
+          "lower": 62.42,
+          "upper": 70.44
         },
         "source_url": "https://benchlm.ai/models/claude-opus-4-8",
         "model_key": "claude-opus-4-8"
@@ -1080,8 +1080,8 @@
         "interval_90_metric": null,
         "source_display_score": 75,
         "source_display_interval_90": {
-          "lower": 71.05,
-          "upper": 78.97
+          "lower": 70.99,
+          "upper": 78.95
         },
         "source_url": "https://benchlm.ai/models/claude-opus-5",
         "model_key": "claude-opus-5"
@@ -1155,10 +1155,10 @@
         "verified_benchmark_count": 31,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 53.9,
+        "source_display_score": 53.7,
         "source_display_interval_90": {
-          "lower": 49.47,
-          "upper": 58.27
+          "lower": 49.28,
+          "upper": 58.14
         },
         "source_url": "https://benchlm.ai/models/claude-sonnet-4-6",
         "model_key": "claude-sonnet-4-6"
@@ -1248,8 +1248,8 @@
         "interval_90_metric": null,
         "source_display_score": 61,
         "source_display_interval_90": {
-          "lower": 56.23,
-          "upper": 65.85
+          "lower": 56.2,
+          "upper": 65.82
         },
         "source_url": "https://benchlm.ai/models/deepseek-v4-pro",
         "model_key": "deepseek-v4-pro"
@@ -1305,7 +1305,7 @@
         "source_display_score": 45.1,
         "source_display_interval_90": {
           "lower": 37.89,
-          "upper": 52.27
+          "upper": 52.25
         },
         "source_url": "https://benchlm.ai/models/gemini-2-5-pro",
         "model_key": "gemini-2-5-pro"
@@ -1381,8 +1381,8 @@
         "interval_90_metric": null,
         "source_display_score": 57.2,
         "source_display_interval_90": {
-          "lower": 47.21,
-          "upper": 67.27
+          "lower": 47.25,
+          "upper": 67.23
         },
         "source_url": "https://benchlm.ai/models/gpt-5-3-codex",
         "model_key": "gpt-5-3-codex"
@@ -1451,8 +1451,8 @@
         "interval_90_metric": null,
         "source_display_score": 73.5,
         "source_display_interval_90": {
-          "lower": 69.52,
-          "upper": 77.52
+          "lower": 69.45,
+          "upper": 77.49
         },
         "source_url": "https://benchlm.ai/models/gpt-5-6-sol",
         "model_key": "gpt-5-6-sol"
@@ -1498,10 +1498,10 @@
         "verified_benchmark_count": 22,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 45.5,
+        "source_display_score": 45.6,
         "source_display_interval_90": {
-          "lower": 40.61,
-          "upper": 50.43
+          "lower": 40.73,
+          "upper": 50.53
         },
         "source_url": "https://benchlm.ai/models/grok-4-3",
         "model_key": "grok-4-3"
@@ -1549,8 +1549,8 @@
         "interval_90_metric": null,
         "source_display_score": 60.5,
         "source_display_interval_90": {
-          "lower": 56.43,
-          "upper": 64.61
+          "lower": 56.36,
+          "upper": 64.58
         },
         "source_url": "https://benchlm.ai/models/grok-4-5",
         "model_key": "grok-4-5"
@@ -1624,10 +1624,10 @@
         "verified_benchmark_count": 57,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 65.4,
+        "source_display_score": 65.3,
         "source_display_interval_90": {
-          "lower": 61.23,
-          "upper": 69.47
+          "lower": 61.2,
+          "upper": 69.46
         },
         "source_url": "https://benchlm.ai/models/qwen3-8-max",
         "model_key": "qwen3-8-max"
@@ -1673,10 +1673,10 @@
         "verified_benchmark_count": 8,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 33.6,
+        "source_display_score": 33.9,
         "source_display_interval_90": {
-          "lower": 26.88,
-          "upper": 40.24
+          "lower": 27.19,
+          "upper": 40.53
         },
         "source_url": "https://benchlm.ai/models/claude-haiku-4-5",
         "model_key": "claude-haiku-4-5"
@@ -1773,8 +1773,8 @@
         "interval_90_metric": null,
         "source_display_score": 63.2,
         "source_display_interval_90": {
-          "lower": 59.08,
-          "upper": 67.22
+          "lower": 59.13,
+          "upper": 67.31
         },
         "source_url": "https://benchlm.ai/models/claude-opus-4-7",
         "model_key": "claude-opus-4-7"
@@ -1834,10 +1834,10 @@
         "verified_benchmark_count": 10,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 46.8,
+        "source_display_score": 46.9,
         "source_display_interval_90": {
-          "lower": 41.87,
-          "upper": 51.65
+          "lower": 42,
+          "upper": 51.72
         },
         "source_url": "https://benchlm.ai/models/claude-sonnet-4-5",
         "model_key": "claude-sonnet-4-5"
@@ -1913,8 +1913,8 @@
         "interval_90_metric": null,
         "source_display_score": 60.9,
         "source_display_interval_90": {
-          "lower": 56.78,
-          "upper": 65
+          "lower": 56.73,
+          "upper": 64.99
         },
         "source_url": "https://benchlm.ai/models/claude-sonnet-5",
         "model_key": "claude-sonnet-5"
@@ -1982,8 +1982,8 @@
         "interval_90_metric": null,
         "source_display_score": 44.5,
         "source_display_interval_90": {
-          "lower": 35.39,
-          "upper": 53.63
+          "lower": 35.41,
+          "upper": 53.61
         },
         "source_url": "https://benchlm.ai/models/gemini-2-5-flash",
         "model_key": "gemini-2-5-flash"
@@ -2053,7 +2053,7 @@
         "source_display_score": 59.8,
         "source_display_interval_90": {
           "lower": 55.72,
-          "upper": 63.94
+          "upper": 63.96
         },
         "source_url": "https://benchlm.ai/models/gemini-3-5-flash",
         "model_key": "gemini-3-5-flash"
@@ -2101,8 +2101,8 @@
         "interval_90_metric": null,
         "source_display_score": 61.7,
         "source_display_interval_90": {
-          "lower": 57.62,
-          "upper": 65.86
+          "lower": 57.58,
+          "upper": 65.84
         },
         "source_url": "https://benchlm.ai/models/gemini-3-6-flash",
         "model_key": "gemini-3-6-flash"
@@ -2150,8 +2150,8 @@
         "interval_90_metric": null,
         "source_display_score": 51.6,
         "source_display_interval_90": {
-          "lower": 46.8,
-          "upper": 56.42
+          "lower": 46.83,
+          "upper": 56.45
         },
         "source_url": "https://benchlm.ai/models/kimi-k2-7-code",
         "model_key": "kimi-k2-7-code"
@@ -2206,7 +2206,7 @@
         "interval_90_metric": null,
         "source_display_score": 68.3,
         "source_display_interval_90": {
-          "lower": 58.97,
+          "lower": 58.95,
           "upper": 77.65
         },
         "source_url": "https://benchlm.ai/models/gpt-5-4-pro",
@@ -2297,8 +2297,8 @@
         "interval_90_metric": null,
         "source_display_score": 69.3,
         "source_display_interval_90": {
-          "lower": 65.28,
-          "upper": 73.4
+          "lower": 65.21,
+          "upper": 73.37
         },
         "source_url": "https://benchlm.ai/models/gpt-5-5",
         "model_key": "gpt-5-5"
@@ -2354,7 +2354,7 @@
         "source_display_score": 70.3,
         "source_display_interval_90": {
           "lower": 60.39,
-          "upper": 80.13
+          "upper": 80.15
         },
         "source_url": "https://benchlm.ai/models/gpt-5-5-pro",
         "model_key": "gpt-5-5-pro"
@@ -2414,10 +2414,10 @@
         "verified_benchmark_count": 39,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 61,
+        "source_display_score": 60.9,
         "source_display_interval_90": {
-          "lower": 56.92,
-          "upper": 65.08
+          "lower": 56.86,
+          "upper": 65.04
         },
         "source_url": "https://benchlm.ai/models/gpt-5-6-luna",
         "model_key": "gpt-5-6-luna"
@@ -2486,8 +2486,8 @@
         "interval_90_metric": null,
         "source_display_score": 66.5,
         "source_display_interval_90": {
-          "lower": 62.34,
-          "upper": 70.66
+          "lower": 62.3,
+          "upper": 70.62
         },
         "source_url": "https://benchlm.ai/models/gpt-5-6-terra",
         "model_key": "gpt-5-6-terra"
@@ -2525,10 +2525,10 @@
         "verified_benchmark_count": 27,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 65.3,
+        "source_display_score": 65.2,
         "source_display_interval_90": {
-          "lower": 61.34,
-          "upper": 69.22
+          "lower": 61.27,
+          "upper": 69.19
         },
         "source_url": "https://benchlm.ai/models/grok-4-6",
         "model_key": "grok-4-6"
@@ -2568,8 +2568,8 @@
         "interval_90_metric": null,
         "source_display_score": 66.6,
         "source_display_interval_90": {
-          "lower": 62.6,
-          "upper": 70.52
+          "lower": 62.59,
+          "upper": 70.53
         },
         "source_url": "https://benchlm.ai/models/gemini-3-7-flash",
         "model_key": "gemini-3-7-flash"
@@ -2609,8 +2609,8 @@
         "interval_90_metric": null,
         "source_display_score": 67.8,
         "source_display_interval_90": {
-          "lower": 63.83,
-          "upper": 71.81
+          "lower": 63.81,
+          "upper": 71.83
         },
         "source_url": "https://benchlm.ai/models/gemini-3-8-flash",
         "model_key": "gemini-3-8-flash"
@@ -2665,8 +2665,8 @@
         "interval_90_metric": null,
         "source_display_score": 83.7,
         "source_display_interval_90": {
-          "lower": 79.59,
-          "upper": 87.83
+          "lower": 79.58,
+          "upper": 87.84
         },
         "source_url": "https://benchlm.ai/models/gpt-6-astra",
         "model_key": "gpt-6-astra"
@@ -2719,10 +2719,10 @@
         "verified_benchmark_count": 51,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 78.6,
+        "source_display_score": 78.5,
         "source_display_interval_90": {
-          "lower": 74.5,
-          "upper": 82.62
+          "lower": 74.46,
+          "upper": 82.6
         },
         "source_url": "https://benchlm.ai/models/claude-fable-5-1",
         "model_key": "claude-fable-5-1"
@@ -2795,10 +2795,10 @@
         "verified_benchmark_count": 67,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 82.4,
+        "source_display_score": 82.5,
         "source_display_interval_90": {
-          "lower": 78.4,
-          "upper": 86.44
+          "lower": 78.46,
+          "upper": 86.54
         },
         "source_url": "https://benchlm.ai/models/claude-opus-5-5",
         "model_key": "claude-opus-5-5"
@@ -2836,10 +2836,10 @@
         "verified_benchmark_count": 23,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 61.3,
+        "source_display_score": 61.2,
         "source_display_interval_90": {
-          "lower": 57.15,
-          "upper": 65.45
+          "lower": 57.08,
+          "upper": 65.42
         },
         "source_url": "https://benchlm.ai/models/gpt-6-luna",
         "model_key": "gpt-6-luna"
@@ -2879,8 +2879,8 @@
         "interval_90_metric": null,
         "source_display_score": 73.8,
         "source_display_interval_90": {
-          "lower": 69.71,
-          "upper": 77.93
+          "lower": 69.64,
+          "upper": 77.9
         },
         "source_url": "https://benchlm.ai/models/gpt-6-sol",
         "model_key": "gpt-6-sol"
@@ -2920,8 +2920,8 @@
         "interval_90_metric": null,
         "source_display_score": 81.1,
         "source_display_interval_90": {
-          "lower": 77.03,
-          "upper": 85.21
+          "lower": 77.02,
+          "upper": 85.24
         },
         "source_url": "https://benchlm.ai/models/gpt-6-1-sol",
         "model_key": "gpt-6-1-sol"
@@ -2959,10 +2959,10 @@
         "verified_benchmark_count": 1,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 41.1,
+        "source_display_score": 41,
         "source_display_interval_90": {
-          "lower": 29.63,
-          "upper": 52.51
+          "lower": 29.5,
+          "upper": 52.44
         },
         "source_url": "https://benchlm.ai/models/qwen3-7-flash",
         "model_key": "qwen3-7-flash"
@@ -3000,10 +3000,10 @@
         "verified_benchmark_count": 27,
         "interval_90": null,
         "interval_90_metric": null,
-        "source_display_score": 79.4,
+        "source_display_score": 79.2,
         "source_display_interval_90": {
-          "lower": 75.39,
-          "upper": 83.41
+          "lower": 75.22,
+          "upper": 83.28
         },
         "source_url": "https://benchlm.ai/models/gemini-4-argon",
         "model_key": "gemini-4-argon"
@@ -3014,8 +3014,8 @@
     "source_url": "https://benchlm.ai/data/models.json",
     "dataset_url": "https://benchlm.ai/data",
     "license": "MIT",
-    "generated_at": "2026-12-20T03:48:14.845Z",
-    "source_last_updated": "December 19, 2026",
+    "generated_at": "2026-12-20T07:56:22.443Z",
+    "source_last_updated": "December 20, 2026",
     "policy": "Exact provider/model matches; model-level verified coverage and no generated rows. Raw cells are reported by the aggregator, not individually verified by this importer. Categories are exploratory, not controlled comparisons. Vendor evidence has priority.",
     "matched_models": 44
   }
