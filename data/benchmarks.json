@@ -443,8 +443,8 @@
         "interval_90_metric": null,
         "source_display_score": 42.4,
         "source_display_interval_90": {
-          "lower": 32.48,
-          "upper": 52.36
+          "lower": 32.49,
+          "upper": 52.37
         },
         "source_url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
         "model_key": "gemini-3-1-flash-lite"
@@ -2486,8 +2486,8 @@
         "interval_90_metric": null,
         "source_display_score": 66.5,
         "source_display_interval_90": {
-          "lower": 62.3,
-          "upper": 70.62
+          "lower": 62.29,
+          "upper": 70.61
         },
         "source_url": "https://benchlm.ai/models/gpt-5-6-terra",
         "model_key": "gpt-5-6-terra"
@@ -3014,8 +3014,8 @@
     "source_url": "https://benchlm.ai/data/models.json",
     "dataset_url": "https://benchlm.ai/data",
     "license": "MIT",
-    "generated_at": "2026-12-20T18:15:32.247Z",
-    "source_last_updated": "December 20, 2026",
+    "generated_at": "2026-12-21T08:04:54.864Z",
+    "source_last_updated": "December 21, 2026",
     "policy": "Exact provider/model matches; model-level verified coverage and no generated rows. Raw cells are reported by the aggregator, not individually verified by this importer. Categories are exploratory, not controlled comparisons. Vendor evidence has priority.",
     "matched_models": 44
   }
