@@ -443,8 +443,8 @@
         "interval_90_metric": null,
         "source_display_score": 42.4,
         "source_display_interval_90": {
-          "lower": 32.49,
-          "upper": 52.37
+          "lower": 32.48,
+          "upper": 52.36
         },
         "source_url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
         "model_key": "gemini-3-1-flash-lite"
@@ -919,8 +919,8 @@
         "interval_90_metric": null,
         "source_display_score": 59.5,
         "source_display_interval_90": {
-          "lower": 55.34,
-          "upper": 63.62
+          "lower": 55.33,
+          "upper": 63.61
         },
         "source_url": "https://benchlm.ai/models/claude-opus-4-6",
         "model_key": "claude-opus-4-6"
@@ -1010,8 +1010,8 @@
         "interval_90_metric": null,
         "source_display_score": 66.4,
         "source_display_interval_90": {
-          "lower": 62.42,
-          "upper": 70.44
+          "lower": 62.41,
+          "upper": 70.43
         },
         "source_url": "https://benchlm.ai/models/claude-opus-4-8",
         "model_key": "claude-opus-4-8"
@@ -1500,8 +1500,8 @@
         "interval_90_metric": null,
         "source_display_score": 45.6,
         "source_display_interval_90": {
-          "lower": 40.73,
-          "upper": 50.53
+          "lower": 40.72,
+          "upper": 50.54
         },
         "source_url": "https://benchlm.ai/models/grok-4-3",
         "model_key": "grok-4-3"
@@ -3014,7 +3014,7 @@
     "source_url": "https://benchlm.ai/data/models.json",
     "dataset_url": "https://benchlm.ai/data",
     "license": "MIT",
-    "generated_at": "2026-12-21T17:06:33.708Z",
+    "generated_at": "2026-12-21T22:32:40.301Z",
     "source_last_updated": "December 21, 2026",
     "policy": "Exact provider/model matches; model-level verified coverage and no generated rows. Raw cells are reported by the aggregator, not individually verified by this importer. Categories are exploratory, not controlled comparisons. Vendor evidence has priority.",
     "matched_models": 44
