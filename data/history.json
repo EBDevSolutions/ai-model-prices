@@ -1968,6 +1968,30 @@
         }
       },
       "source_url": "https://docs.x.ai/developers/pricing"
+    },
+    {
+      "timestamp": "2027-01-01T16:03:48Z",
+      "provider": "xai",
+      "model_id": "xai:grok-4.20-0309-non-reasoning",
+      "event_type": "not_listed",
+      "changes": {},
+      "source_url": "https://docs.x.ai/developers/pricing"
+    },
+    {
+      "timestamp": "2027-01-01T16:03:48Z",
+      "provider": "xai",
+      "model_id": "xai:grok-4.20-0309-reasoning",
+      "event_type": "not_listed",
+      "changes": {},
+      "source_url": "https://docs.x.ai/developers/pricing"
+    },
+    {
+      "timestamp": "2027-01-01T16:03:48Z",
+      "provider": "xai",
+      "model_id": "xai:grok-4.20-multi-agent-0309",
+      "event_type": "not_listed",
+      "changes": {},
+      "source_url": "https://docs.x.ai/developers/pricing"
     }
   ]
 }

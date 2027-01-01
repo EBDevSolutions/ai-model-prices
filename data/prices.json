@@ -2,8 +2,8 @@
   "schema_version": 2,
   "currency": "USD",
   "unit": "1M tokens",
-  "last_checked_at": "2027-01-01T07:35:59Z",
-  "last_updated_at": "2027-01-01T00:22:08Z",
+  "last_checked_at": "2027-01-01T16:03:48Z",
+  "last_updated_at": "2027-01-01T16:03:48Z",
   "snapshot_note": "Dynamiczny katalog wykryty z oficjalnych tabel; zakres i jednostki opisuje README.",
   "providers": [
     {
@@ -11,7 +11,7 @@
       "name": "OpenAI",
       "source_url": "https://developers.openai.com/api/docs/pricing",
       "status": "error",
-      "last_checked_at": "2027-01-01T07:35:59Z",
+      "last_checked_at": "2027-01-01T16:03:48Z",
       "last_success_at": "2026-10-20T17:01:20Z",
       "error": "ValueError: incomplete discovery: 0 model(s), expected at least 5",
       "model_count": 5
@@ -21,7 +21,7 @@
       "name": "Anthropic",
       "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "error",
-      "last_checked_at": "2027-01-01T07:35:59Z",
+      "last_checked_at": "2027-01-01T16:03:48Z",
       "last_success_at": "2026-09-23T14:57:20Z",
       "error": "ValueError: incomplete discovery: 0 model(s), expected at least 5",
       "model_count": 18
@@ -31,7 +31,7 @@
       "name": "Google Gemini",
       "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
       "status": "error",
-      "last_checked_at": "2027-01-01T07:35:59Z",
+      "last_checked_at": "2027-01-01T16:03:48Z",
       "last_success_at": "2026-11-02T09:22:04Z",
       "error": "ValueError: incomplete discovery: 0 model(s), expected at least 8",
       "model_count": 24
@@ -41,8 +41,8 @@
       "name": "xAI",
       "source_url": "https://docs.x.ai/developers/pricing",
       "status": "ok",
-      "last_checked_at": "2027-01-01T07:35:59Z",
-      "last_success_at": "2027-01-01T07:35:59Z",
+      "last_checked_at": "2027-01-01T16:03:48Z",
+      "last_success_at": "2027-01-01T16:03:48Z",
       "error": null,
       "model_count": 5
     },
@@ -51,8 +51,8 @@
       "name": "DeepSeek",
       "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
       "status": "ok",
-      "last_checked_at": "2027-01-01T07:35:59Z",
-      "last_success_at": "2027-01-01T07:35:59Z",
+      "last_checked_at": "2027-01-01T16:03:48Z",
+      "last_success_at": "2027-01-01T16:03:48Z",
       "error": null,
       "model_count": 2
     },
@@ -61,7 +61,7 @@
       "name": "Alibaba / Qwen",
       "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
       "status": "error",
-      "last_checked_at": "2027-01-01T07:35:59Z",
+      "last_checked_at": "2027-01-01T16:03:48Z",
       "last_success_at": "2026-11-18T02:21:53Z",
       "error": "ValueError: incomplete discovery: 1 model(s), expected at least 2",
       "model_count": 3
@@ -71,7 +71,7 @@
       "name": "Moonshot / Kimi",
       "source_url": "https://platform.kimi.ai/docs/pricing/chat-k3",
       "status": "error",
-      "last_checked_at": "2027-01-01T07:35:59Z",
+      "last_checked_at": "2027-01-01T16:03:48Z",
       "last_success_at": "2026-10-20T17:01:20Z",
       "error": "ValueError: incomplete discovery: 0 model(s), expected at least 4",
       "model_count": 4
@@ -491,7 +491,7 @@
       "updated_at": "2026-09-07T21:03:09Z",
       "availability": "active",
       "active": true,
-      "last_seen_at": "2027-01-01T07:35:59Z",
+      "last_seen_at": "2027-01-01T16:03:48Z",
       "missing_checks": 0,
       "first_seen_at": "2026-08-09T00:00:00Z",
       "price_comparable": true
@@ -511,7 +511,7 @@
       "price_comparable": true,
       "source_url": "https://api-docs.deepseek.com/quick_start/pricing/",
       "first_seen_at": "2026-09-10T06:37:06Z",
-      "last_seen_at": "2027-01-01T07:35:59Z",
+      "last_seen_at": "2027-01-01T16:03:48Z",
       "updated_at": "2026-09-10T06:37:06Z",
       "missing_checks": 0
     },
@@ -530,7 +530,7 @@
       "availability": "not_listed",
       "active": false,
       "last_seen_at": "2026-09-10T01:25:09Z",
-      "missing_checks": 471,
+      "missing_checks": 472,
       "first_seen_at": "2026-08-09T00:00:00Z",
       "price_comparable": true
     },
@@ -551,7 +551,7 @@
       "first_seen_at": "2026-08-21T09:49:03Z",
       "last_seen_at": "2026-09-10T01:25:09Z",
       "updated_at": "2026-09-07T21:03:09Z",
-      "missing_checks": 471
+      "missing_checks": 472
     },
     {
       "id": "deepseek:deepseek-v4-pro-2",
@@ -570,7 +570,7 @@
       "first_seen_at": "2026-09-10T06:37:06Z",
       "last_seen_at": "2026-09-19T01:33:28Z",
       "updated_at": "2026-09-10T06:37:06Z",
-      "missing_checks": 415
+      "missing_checks": 416
     },
     {
       "id": "google:gemini-2.5-flash",
@@ -1580,63 +1580,6 @@
       "missing_checks": 58
     },
     {
-      "id": "xai:grok-4.20-0309-non-reasoning",
-      "provider": "xai",
-      "name": "Grok 4.20 0309 Non Reasoning",
-      "model_id": "grok-4.20-0309-non-reasoning",
-      "input": 1.25,
-      "cached_input": 0.2,
-      "output": 2.5,
-      "tier": "standard · short context",
-      "context_note": "Context: 1M; long-context rates may differ.",
-      "availability": "active",
-      "active": true,
-      "source_url": "https://docs.x.ai/developers/pricing",
-      "first_seen_at": "2026-08-09T08:02:15Z",
-      "last_seen_at": "2026-12-09T22:23:26Z",
-      "updated_at": "2026-08-09T08:02:15Z",
-      "missing_checks": 2,
-      "price_comparable": true
-    },
-    {
-      "id": "xai:grok-4.20-0309-reasoning",
-      "provider": "xai",
-      "name": "Grok 4.20 0309 Reasoning",
-      "model_id": "grok-4.20-0309-reasoning",
-      "input": 1.25,
-      "cached_input": 0.2,
-      "output": 2.5,
-      "tier": "standard · short context",
-      "context_note": "Context: 1M; long-context rates may differ.",
-      "availability": "active",
-      "active": true,
-      "source_url": "https://docs.x.ai/developers/pricing",
-      "first_seen_at": "2026-08-09T08:02:15Z",
-      "last_seen_at": "2026-12-09T22:23:26Z",
-      "updated_at": "2026-08-09T08:02:15Z",
-      "missing_checks": 2,
-      "price_comparable": true
-    },
-    {
-      "id": "xai:grok-4.20-multi-agent-0309",
-      "provider": "xai",
-      "name": "Grok 4.20 Multi Agent 0309",
-      "model_id": "grok-4.20-multi-agent-0309",
-      "input": 1.25,
-      "cached_input": 0.2,
-      "output": 2.5,
-      "tier": "standard · short context",
-      "context_note": "Context: 1M; long-context rates may differ.",
-      "availability": "active",
-      "active": true,
-      "source_url": "https://docs.x.ai/developers/pricing",
-      "first_seen_at": "2026-08-09T08:02:15Z",
-      "last_seen_at": "2026-12-09T22:23:26Z",
-      "updated_at": "2026-08-09T08:02:15Z",
-      "missing_checks": 2,
-      "price_comparable": true
-    },
-    {
       "id": "xai:grok-4.3",
       "provider": "xai",
       "name": "Grok 4.3",
@@ -1650,7 +1593,7 @@
       "updated_at": "2026-08-09T00:00:00Z",
       "availability": "active",
       "active": true,
-      "last_seen_at": "2027-01-01T07:35:59Z",
+      "last_seen_at": "2027-01-01T16:03:48Z",
       "missing_checks": 0,
       "first_seen_at": "2026-08-09T00:00:00Z",
       "price_comparable": true
@@ -1669,7 +1612,7 @@
       "updated_at": "2026-08-09T00:00:00Z",
       "availability": "active",
       "active": true,
-      "last_seen_at": "2027-01-01T07:35:59Z",
+      "last_seen_at": "2027-01-01T16:03:48Z",
       "missing_checks": 0,
       "first_seen_at": "2026-08-09T00:00:00Z",
       "price_comparable": true
@@ -1689,7 +1632,7 @@
       "price_comparable": true,
       "source_url": "https://docs.x.ai/developers/pricing",
       "first_seen_at": "2026-08-12T16:31:36Z",
-      "last_seen_at": "2027-01-01T07:35:59Z",
+      "last_seen_at": "2027-01-01T16:03:48Z",
       "updated_at": "2026-08-12T16:31:36Z",
       "missing_checks": 0
     },
@@ -1708,7 +1651,7 @@
       "price_comparable": true,
       "source_url": "https://docs.x.ai/developers/pricing",
       "first_seen_at": "2026-09-21T19:43:07Z",
-      "last_seen_at": "2027-01-01T07:35:59Z",
+      "last_seen_at": "2027-01-01T16:03:48Z",
       "updated_at": "2026-09-21T19:43:07Z",
       "missing_checks": 0
     },
@@ -1727,9 +1670,66 @@
       "price_comparable": true,
       "source_url": "https://docs.x.ai/developers/pricing",
       "first_seen_at": "2027-01-01T00:22:08Z",
-      "last_seen_at": "2027-01-01T07:35:59Z",
+      "last_seen_at": "2027-01-01T16:03:48Z",
       "updated_at": "2027-01-01T00:22:08Z",
       "missing_checks": 0
+    },
+    {
+      "id": "xai:grok-4.20-0309-non-reasoning",
+      "provider": "xai",
+      "name": "Grok 4.20 0309 Non Reasoning",
+      "model_id": "grok-4.20-0309-non-reasoning",
+      "input": 1.25,
+      "cached_input": 0.2,
+      "output": 2.5,
+      "tier": "standard · short context",
+      "context_note": "Context: 1M; long-context rates may differ.",
+      "availability": "not_listed",
+      "active": false,
+      "source_url": "https://docs.x.ai/developers/pricing",
+      "first_seen_at": "2026-08-09T08:02:15Z",
+      "last_seen_at": "2026-12-09T22:23:26Z",
+      "updated_at": "2026-08-09T08:02:15Z",
+      "missing_checks": 3,
+      "price_comparable": true
+    },
+    {
+      "id": "xai:grok-4.20-0309-reasoning",
+      "provider": "xai",
+      "name": "Grok 4.20 0309 Reasoning",
+      "model_id": "grok-4.20-0309-reasoning",
+      "input": 1.25,
+      "cached_input": 0.2,
+      "output": 2.5,
+      "tier": "standard · short context",
+      "context_note": "Context: 1M; long-context rates may differ.",
+      "availability": "not_listed",
+      "active": false,
+      "source_url": "https://docs.x.ai/developers/pricing",
+      "first_seen_at": "2026-08-09T08:02:15Z",
+      "last_seen_at": "2026-12-09T22:23:26Z",
+      "updated_at": "2026-08-09T08:02:15Z",
+      "missing_checks": 3,
+      "price_comparable": true
+    },
+    {
+      "id": "xai:grok-4.20-multi-agent-0309",
+      "provider": "xai",
+      "name": "Grok 4.20 Multi Agent 0309",
+      "model_id": "grok-4.20-multi-agent-0309",
+      "input": 1.25,
+      "cached_input": 0.2,
+      "output": 2.5,
+      "tier": "standard · short context",
+      "context_note": "Context: 1M; long-context rates may differ.",
+      "availability": "not_listed",
+      "active": false,
+      "source_url": "https://docs.x.ai/developers/pricing",
+      "first_seen_at": "2026-08-09T08:02:15Z",
+      "last_seen_at": "2026-12-09T22:23:26Z",
+      "updated_at": "2026-08-09T08:02:15Z",
+      "missing_checks": 3,
+      "price_comparable": true
     },
     {
       "id": "xai:grok-build-0.1",
@@ -1746,7 +1746,7 @@
       "availability": "not_listed",
       "active": false,
       "last_seen_at": "2026-11-24T00:18:45Z",
-      "missing_checks": 40,
+      "missing_checks": 41,
       "first_seen_at": "2026-08-09T00:00:00Z",
       "price_comparable": true
     }
