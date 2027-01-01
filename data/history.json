@@ -1947,6 +1947,27 @@
       "event_type": "not_listed",
       "changes": {},
       "source_url": "https://docs.x.ai/developers/pricing"
+    },
+    {
+      "timestamp": "2027-01-01T00:22:08Z",
+      "provider": "xai",
+      "model_id": "xai:grok-5-beta",
+      "event_type": "added",
+      "changes": {
+        "input": {
+          "from": null,
+          "to": 2.0
+        },
+        "cached_input": {
+          "from": null,
+          "to": 0.2
+        },
+        "output": {
+          "from": null,
+          "to": 6.0
+        }
+      },
+      "source_url": "https://docs.x.ai/developers/pricing"
     }
   ]
 }
